@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "organization": "AIRA Global Tech",
+  "platforms": [
+    {
+      "name": "AiraCode",
+      "features": [
+        "DSA practice and coding challenges"
+      ],
+      "availability": {
+        "value": null,
+        "status": "not_confirmed"
+      },
+      "access_url": {
+        "value": null,
+        "status": "not_provided"
+      },
+      "status": "listed_in_user_provided_profile_not_independently_verified"
+    },
+    {
+      "name": "AiraWeb",
+      "features": [
+        "Frontend development practice"
+      ],
+      "availability": {
+        "value": null,
+        "status": "not_confirmed"
+      },
+      "access_url": {
+        "value": null,
+        "status": "not_provided"
+      },
+      "status": "listed_in_user_provided_profile_not_independently_verified"
+    },
+    {
+      "name": "AiraSQL",
+      "features": [
+        "SQL and database challenges"
+      ],
+      "availability": {
+        "value": null,
+        "status": "not_confirmed"
+      },
+      "access_url": {
+        "value": null,
+        "status": "not_provided"
+      },
+      "status": "listed_in_user_provided_profile_not_independently_verified"
+    },
+    {
+      "name": "AiraIDE",
+      "features": [
+        "Cloud-based multi-language coding environment"
+      ],
+      "availability": {
+        "value": null,
+        "status": "not_confirmed"
+      },
+      "access_url": {
+        "value": null,
+        "status": "not_provided"
+      },
+      "status": "listed_in_user_provided_profile_not_independently_verified"
+    },
+    {
+      "name": "AiraFix",
+      "features": [
+        "Debugging and problem-solving practice"
+      ],
+      "availability": {
+        "value": null,
+        "status": "not_confirmed"
+      },
+      "access_url": {
+        "value": null,
+        "status": "not_provided"
+      },
+      "status": "listed_in_user_provided_profile_not_independently_verified"
+    },
+    {
+      "name": "AiraAptitude",
+      "features": [
+        "Aptitude and placement preparation"
+      ],
+      "availability": {
+        "value": null,
+        "status": "not_confirmed"
+      },
+      "access_url": {
+        "value": null,
+        "status": "not_provided"
+      },
+      "status": "listed_in_user_provided_profile_not_independently_verified"
+    },
+    {
+      "name": "Interactive AIRA AI Tutor",
+      "features": [
+        "AI tutor functionality is mentioned in the official homepage excerpt."
+      ],
+      "availability": {
+        "value": null,
+        "status": "confirm_with_AIRA"
+      },
+      "access_url": {
+        "value": null,
+        "status": "not_provided"
+      },
+      "status": "official_site_excerpt"
+    }
+  ]
+}

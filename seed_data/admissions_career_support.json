@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "organization": "AIRA Global Tech",
+  "admissions": {
+    "official_contact_path": {
+      "phone": "+91 96779 99115",
+      "email": "info@airaglobaltech.com",
+      "website": "https://www.airaglobaltech.com/",
+      "status": "official_site_excerpt",
+      "source_id": "SRC-OFFICIAL-HOME"
+    },
+    "enrollment_path": {
+      "summary": "The official-site excerpt includes Enroll/Apply and contact or discovery-call pathways.",
+      "status": "official_site_excerpt",
+      "details": "Exact application steps, required documents and cohort start dates were not confirmed.",
+      "source_id": "SRC-OFFICIAL-HOME"
+    },
+    "eligibility": {
+      "summary": null,
+      "status": "not_provided",
+      "source_id": "SRC-NOT-PROVIDED"
+    },
+    "batch_dates_and_timings": {
+      "summary": null,
+      "status": "not_provided",
+      "source_id": "SRC-NOT-PROVIDED"
+    },
+    "application_or_registration_fee": {
+      "summary": null,
+      "status": "not_provided",
+      "source_id": "SRC-NOT-PROVIDED"
+    }
+  },
+  "career_support": {
+    "described_services": [
+      {
+        "name": "Placement preparation",
+        "details": "One month is allocated in the flagship program structure; official excerpt describes interview and resume preparation.",
+        "status": "official_site_excerpt",
+        "source_id": "SRC-OFFICIAL-FLAGSHIP"
+      },
+      {
+        "name": "Internship and project experience",
+        "details": "Two-month supervised internship/project phase is described in the flagship program.",
+        "status": "official_site_excerpt",
+        "source_id": "SRC-OFFICIAL-FLAGSHIP"
+      },
+      {
+        "name": "Internship opportunities",
+        "details": "Separate internship domains and 30/45/60-day tracks appear in the supplied profile; current availability and terms are unverified.",
+        "status": "user_supplied_unverified",
+        "source_id": "SRC-USER-PROFILE"
+      }
+    ],
+    "guaranteed_placement": {
+      "summary": null,
+      "status": "not_provided",
+      "source_id": "SRC-NOT-PROVIDED"
+    },
+    "salary_or_placement_statistics": {
+      "summary": null,
+      "status": "not_provided",
+      "source_id": "SRC-NOT-PROVIDED"
+    },
+    "eligibility_for_career_services": {
+      "summary": null,
+      "status": "not_provided",
+      "source_id": "SRC-NOT-PROVIDED"
+    }
+  }
+}

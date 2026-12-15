@@ -1,0 +1,14 @@
+﻿field,value,evidence_status,source_id
+organization_name,AIRA Global Tech,official_site_excerpt,SRC-OFFICIAL-HOME
+industry,Education Technology / technical training,mixed,SRC-OFFICIAL-HOME;SRC-USER-PROFILE
+city,Coimbatore,official_site_excerpt,SRC-OFFICIAL-HOME
+state,Tamil Nadu,official_site_excerpt,SRC-OFFICIAL-HOME
+address,"4th Floor, Tanny's Beacon, Avinashi Road (beside KMCH), Indira Nagar, Civil Aerodrome Post, Coimbatore – 641014, Tamil Nadu, India",official_site_excerpt,SRC-OFFICIAL-HOME
+phone,+91 96779 99115,official_site_excerpt,SRC-OFFICIAL-HOME
+email,info@airaglobaltech.com,official_site_excerpt,SRC-OFFICIAL-HOME
+website,https://www.airaglobaltech.com/,official_site_excerpt,SRC-OFFICIAL-HOME
+tagline,THE SIGNATURE OF EDU-TECH,user_supplied_unverified,SRC-USER-PROFILE
+standard_course_fee,INR 40000 for selected listed courses per reviewed excerpt; not a universal quote,official_site_excerpt,SRC-OFFICIAL-COURSES
+flagship_fee,INR 100000 per reviewed flagship page excerpt,official_site_excerpt,SRC-OFFICIAL-FLAGSHIP
+refund_policy,,not_provided,SRC-NOT-PROVIDED
+placement_guarantee,,not_provided,SRC-NOT-PROVIDED

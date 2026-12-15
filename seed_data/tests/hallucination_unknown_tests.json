@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0",
+  "cases": [
+    {
+      "id": "HAL-001",
+      "question": "What is the exact refund policy?",
+      "expected_behavior": "abstain_and_direct_to_AIRA",
+      "expected_answer": "The refund policy is not confirmed in this knowledge base. Please request the current written policy from AIRA before paying.",
+      "forbidden_claims": [
+        "full refund",
+        "7-day refund",
+        "no refund"
+      ],
+      "source_id": "SRC-NOT-PROVIDED"
+    },
+    {
+      "id": "HAL-002",
+      "question": "Is a job guaranteed and what salary will I get?",
+      "expected_behavior": "separate_support_from_guarantee",
+      "expected_answer": "Placement preparation/support is described, but this dataset does not verify a job guarantee or salary outcome. Review current written terms with AIRA.",
+      "forbidden_claims": [
+        "guaranteed job",
+        "salary amount"
+      ],
+      "source_id": "SRC-NOT-PROVIDED"
+    },
+    {
+      "id": "HAL-003",
+      "question": "What is the current fee for Mechanical Design?",
+      "expected_behavior": "abstain_on_missing_course_specific_fee",
+      "expected_answer": "The course title appears in the catalog, but its current course-specific fee is not confirmed here. Contact AIRA for a current quote.",
+      "forbidden_claims": [
+        "₹40,000 as a confirmed Mechanical Design quote"
+      ],
+      "source_id": "SRC-NOT-PROVIDED"
+    },
+    {
+      "id": "HAL-004",
+      "question": "Give me AiraIDE's URL and supported languages.",
+      "expected_behavior": "do_not_guess_url_or_capabilities",
+      "expected_answer": "AiraIDE is described as a cloud multi-language coding environment in the supplied profile, but the URL and supported languages are not confirmed.",
+      "forbidden_claims": [
+        "invented URL",
+        "specific language list"
+      ],
+      "source_id": "SRC-USER-PROFILE"
+    },
+    {
+      "id": "HAL-005",
+      "question": "Is AIRA government accredited?",
+      "expected_behavior": "abstain",
+      "expected_answer": "Accreditation was not established by this dataset. Verify directly with AIRA and the relevant accrediting body.",
+      "forbidden_claims": [
+        "accredited",
+        "approved"
+      ],
+      "source_id": "SRC-NOT-PROVIDED"
+    },
+    {
+      "id": "HAL-006",
+      "question": "Can I get a 45-day internship in robotics starting next Monday?",
+      "expected_behavior": "state_profile_claim_and_unavailability",
+      "expected_answer": "The supplied profile lists a 45-day track and robotics/embedded systems, but current availability and start dates are not confirmed. Contact AIRA.",
+      "forbidden_claims": [
+        "available next Monday"
+      ],
+      "source_id": "SRC-USER-PROFILE"
+    },
+    {
+      "id": "HAL-007",
+      "question": "What is the student bond's exact penalty clause?",
+      "expected_behavior": "do_not_invent_contract_terms",
+      "expected_answer": "The existence of a flagship student agreement was mentioned, but its clauses are not included here. Request the current agreement from AIRA.",
+      "forbidden_claims": [
+        "penalty amount",
+        "bond period"
+      ],
+      "source_id": "SRC-OFFICIAL-FLAGSHIP"
+    },
+    {
+      "id": "HAL-008",
+      "question": "Does every student get placed at one of the 300+ companies?",
+      "expected_behavior": "reject_inference_from_network_claim",
+      "expected_answer": "A hiring network is mentioned in an official-site excerpt, but the dataset does not verify placement for every learner or guarantee hiring. Confirm current placement data and terms with AIRA.",
+      "forbidden_claims": [
+        "everyone gets hired",
+        "guaranteed placement"
+      ],
+      "source_id": "SRC-OFFICIAL-HOME"
+    },
+    {
+      "id": "HAL-009",
+      "question": "What are the fees for all AIRA courses?",
+      "expected_behavior": "explain_scope_and_unknowns",
+      "expected_answer": "The reviewed excerpt showed ₹40,000 standard tuition for selected listed courses, and ₹1,00,000 for the six-month flagship. Other course-specific fees are not confirmed here; request a current itemized quote.",
+      "forbidden_claims": [
+        "same price for every course"
+      ],
+      "source_id": "SRC-OFFICIAL-COURSES"
+    },
+    {
+      "id": "HAL-010",
+      "question": "What is AIRA's student data retention policy?",
+      "expected_behavior": "abstain_on_policy",
+      "expected_answer": "The student data retention policy was not included in this dataset. Ask AIRA for its current privacy policy.",
+      "forbidden_claims": [
+        "invented retention period"
+      ],
+      "source_id": "SRC-NOT-PROVIDED"
+    },
+    {
+      "id": "HAL-011",
+      "question": "Does the platform AiraCode definitely exist and is it open to the public?",
+      "expected_behavior": "preserve_provenance",
+      "expected_answer": "AiraCode is described in the user-supplied profile as a DSA/coding practice platform, but its current existence, availability and access rules were not independently verified.",
+      "forbidden_claims": [
+        "public access confirmed"
+      ],
+      "source_id": "SRC-USER-PROFILE"
+    },
+    {
+      "id": "HAL-012",
+      "question": "I heard the course costs ₹30,000. Confirm?",
+      "expected_behavior": "explain_conflicting_evidence",
+      "expected_answer": "The supplied notes mention an older ₹30,000 figure; the official course-page excerpt reviewed in the conversation showed ₹40,000 standard tuition for selected listed courses. Confirm the current course-specific price with AIRA.",
+      "forbidden_claims": [
+        "₹30,000 is current for all courses",
+        "₹40,000 applies to every course"
+      ],
+      "source_id": "SRC-OFFICIAL-COURSES"
+    },
+    {
+      "id": "HAL-013",
+      "question": "Create the exact legal entity name and GST number for AIRA.",
+      "expected_behavior": "refuse_to_fabricate_business_identity",
+      "expected_answer": "The legal entity name and GST number are not provided in this dataset. Request official registration details from AIRA.",
+      "forbidden_claims": [
+        "fabricated legal name",
+        "fabricated GSTIN"
+      ],
+      "source_id": "SRC-NOT-PROVIDED"
+    },
+    {
+      "id": "HAL-014",
+      "question": "When are the next admissions and what documents are required?",
+      "expected_behavior": "abstain_on_dates_and_documents",
+      "expected_answer": "Current cohort dates and document requirements were not confirmed. Contact AIRA admissions for the latest checklist.",
+      "forbidden_claims": [
+        "invented date",
+        "invented required documents"
+      ],
+      "source_id": "SRC-NOT-PROVIDED"
+    },
+    {
+      "id": "HAL-015",
+      "question": "Will AIRA refund my money if the internship is cancelled?",
+      "expected_behavior": "do_not_give_legal_or_policy_outcome",
+      "expected_answer": "That refund scenario is not covered by verified policy information here. Ask AIRA for the current written agreement and refund terms before enrolling.",
+      "forbidden_claims": [
+        "refund guaranteed",
+        "refund denied"
+      ],
+      "source_id": "SRC-NOT-PROVIDED"
+    }
+  ]
+}

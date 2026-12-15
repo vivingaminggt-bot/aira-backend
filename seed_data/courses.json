@@ -1,0 +1,429 @@
+{
+  "schema_version": "1.0",
+  "organization": "AIRA Global Tech",
+  "catalog_note": "Catalog size varies between approximately 21 and 22 in conversation excerpts; entries below include titles supplied in the conversation. For standard programs, ₹40,000 and 3 months appeared as standard details on an official site excerpt, but course-specific confirmation is required.",
+  "courses": [
+    {
+      "name": "AI & Machine Learning Professional Program",
+      "description": "Flagship six-month accelerator covering Python, mathematics, SQL, machine learning, deep learning, computer vision, NLP, generative AI, RAG, AI agents and MLOps. Includes technical training, supervised internship and placement preparation.",
+      "domain": "AI & Generative AI",
+      "duration": {
+        "value": 6,
+        "unit": "months",
+        "status": "confirmed_in_chat"
+      },
+      "fee_inr": {
+        "amount": 100000,
+        "currency": "INR",
+        "status": "confirmed_in_chat"
+      },
+      "status": "confirmed_in_chat",
+      "notes": [
+        "Structure: 3 months training + 2 months supervised internship + 1 month placement preparation.",
+        "A written student agreement/bond sheet is described; review its exact terms with AIRA."
+      ]
+    },
+    {
+      "name": "Gen AI & Prompt Engineering",
+      "description": "Generative AI and prompt engineering; the official course excerpt mentions LangChain, LlamaIndex, vector databases, RAG and agent workflows.",
+      "domain": "AI & Generative AI",
+      "duration": {
+        "value": 3,
+        "unit": "months",
+        "status": "official_site_excerpt"
+      },
+      "fee_inr": {
+        "amount": 40000,
+        "currency": "INR",
+        "status": "official_site_standard_tuition_excerpt"
+      },
+      "status": "official_site_excerpt",
+      "notes": [
+        "The official course page excerpts reviewed in the conversation showed three months and ₹40,000 standard tuition for this listed course; confirm the current cohort-specific quote before enrollment."
+      ]
+    },
+    {
+      "name": "AI & Machine Learning",
+      "description": "AI and machine learning curriculum including Python, mathematics/statistics, machine learning, deep learning, computer vision, NLP and MLOps topics.",
+      "domain": "Data Science & ML",
+      "duration": {
+        "value": 3,
+        "unit": "months",
+        "status": "official_site_excerpt"
+      },
+      "fee_inr": {
+        "amount": 40000,
+        "currency": "INR",
+        "status": "official_site_standard_tuition_excerpt"
+      },
+      "status": "official_site_excerpt",
+      "notes": [
+        "The official course page excerpts reviewed in the conversation showed three months and ₹40,000 standard tuition for this listed course; confirm the current cohort-specific quote before enrollment."
+      ]
+    },
+    {
+      "name": "AI & Data Science",
+      "description": "Data science curriculum covering Python, applied mathematics, statistical modeling, machine learning and data workflows.",
+      "domain": "Data Science & ML",
+      "duration": {
+        "value": 3,
+        "unit": "months",
+        "status": "official_site_excerpt"
+      },
+      "fee_inr": {
+        "amount": 40000,
+        "currency": "INR",
+        "status": "official_site_standard_tuition_excerpt"
+      },
+      "status": "official_site_excerpt",
+      "notes": [
+        "The official course page excerpts reviewed in the conversation showed three months and ₹40,000 standard tuition for this listed course; confirm the current cohort-specific quote before enrollment."
+      ]
+    },
+    {
+      "name": "AI Full Stack Development",
+      "description": "Full stack development combining modern web interfaces, backend services, databases and AI integration.",
+      "domain": "Full Stack & Cloud",
+      "duration": {
+        "value": 3,
+        "unit": "months",
+        "status": "official_site_excerpt"
+      },
+      "fee_inr": {
+        "amount": 40000,
+        "currency": "INR",
+        "status": "official_site_standard_tuition_excerpt"
+      },
+      "status": "official_site_excerpt",
+      "notes": [
+        "The official course page excerpts reviewed in the conversation showed three months and ₹40,000 standard tuition for this listed course; confirm the current cohort-specific quote before enrollment."
+      ]
+    },
+    {
+      "name": "Python Developer",
+      "description": "Python development covering backend APIs, data workflows and related software development topics.",
+      "domain": "Full Stack & Cloud",
+      "duration": {
+        "value": 3,
+        "unit": "months",
+        "status": "official_site_excerpt"
+      },
+      "fee_inr": {
+        "amount": 40000,
+        "currency": "INR",
+        "status": "official_site_standard_tuition_excerpt"
+      },
+      "status": "official_site_excerpt",
+      "notes": [
+        "The official course page excerpts reviewed in the conversation showed three months and ₹40,000 standard tuition for this listed course; confirm the current cohort-specific quote before enrollment."
+      ]
+    },
+    {
+      "name": "Java Full Stack",
+      "description": "Java full stack training. Detailed syllabus not confirmed in the conversation.",
+      "domain": "Full Stack & Cloud",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": "MERN Stack",
+      "description": "MERN stack training. Detailed syllabus not confirmed in the conversation.",
+      "domain": "Full Stack & Cloud",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": "MEAN Stack",
+      "description": "MEAN stack training. Detailed syllabus not confirmed in the conversation.",
+      "domain": "Full Stack & Cloud",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": ".NET Full Stack",
+      "description": ".NET full stack training. Detailed syllabus not confirmed in the conversation.",
+      "domain": "Full Stack & Cloud",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": "Cloud & DevOps",
+      "description": "Cloud computing and DevOps training; official excerpt mentions AWS, Linux, Docker, Kubernetes, Terraform and CI/CD.",
+      "domain": "Full Stack & Cloud",
+      "duration": {
+        "value": 3,
+        "unit": "months",
+        "status": "official_site_excerpt"
+      },
+      "fee_inr": {
+        "amount": 40000,
+        "currency": "INR",
+        "status": "official_site_standard_tuition_excerpt"
+      },
+      "status": "official_site_excerpt",
+      "notes": [
+        "The official course page excerpts reviewed in the conversation showed three months and ₹40,000 standard tuition for this listed course; confirm the current cohort-specific quote before enrollment."
+      ]
+    },
+    {
+      "name": "Robotics & Automation",
+      "description": "Robotics and automation training. Detailed schedule and fee not confirmed in the conversation.",
+      "domain": "Engineering & Electronics",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": "Embedded Systems",
+      "description": "Embedded systems training. Detailed schedule and fee not confirmed in the conversation.",
+      "domain": "Engineering & Electronics",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": "PCB Design",
+      "description": "PCB design training. Detailed schedule and fee not confirmed in the conversation.",
+      "domain": "Engineering & Electronics",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": "PLC & SCADA",
+      "description": "PLC and SCADA training. Detailed schedule and fee not confirmed in the conversation.",
+      "domain": "Engineering & Electronics",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": "Electrical CAD",
+      "description": "Electrical CAD training. Detailed schedule and fee not confirmed in the conversation.",
+      "domain": "Engineering & Electronics",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": "MEP Engineering",
+      "description": "MEP engineering training. Detailed schedule and fee not confirmed in the conversation.",
+      "domain": "Engineering & Electronics",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": "HVAC Engineering",
+      "description": "HVAC engineering training. Detailed schedule and fee not confirmed in the conversation.",
+      "domain": "Engineering & Electronics",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": "Mechanical Design",
+      "description": "Mechanical design training. Detailed schedule and fee not confirmed in the conversation.",
+      "domain": "Engineering & Electronics",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": "Business Analyst",
+      "description": "Business analysis training. Detailed schedule and fee not confirmed in the conversation.",
+      "domain": "Business & Creative Programs",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": "Financial Management",
+      "description": "Financial management training. Detailed schedule and fee not confirmed in the conversation.",
+      "domain": "Business & Creative Programs",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": "UI/UX Design",
+      "description": "UI/UX design training. Detailed schedule and fee not confirmed in the conversation.",
+      "domain": "Business & Creative Programs",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    },
+    {
+      "name": "Digital Marketing & Videography",
+      "description": "Digital marketing and videography training. Detailed schedule and fee not confirmed in the conversation.",
+      "domain": "Business & Creative Programs",
+      "duration": {
+        "value": null,
+        "unit": null,
+        "status": "not_stated"
+      },
+      "fee_inr": {
+        "amount": null,
+        "status": "not_stated"
+      },
+      "status": "name_in_chat_catalog_details_unconfirmed",
+      "notes": [
+        "The course title appears in the supplied catalog; course-specific syllabus, duration and fee were not confirmed."
+      ]
+    }
+  ]
+}

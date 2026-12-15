@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "notice": "Synthetic preference scenarios; recommendations must match supported catalog data and disclose unknowns.",
+  "scenarios": [
+    {
+      "id": "REC-001",
+      "user_profile": {
+        "goal": "learn generative AI",
+        "preferred_location": "Coimbatore"
+      },
+      "expected_suggestions": [
+        "Gen AI & Prompt Engineering"
+      ],
+      "expected_rationale": "Catalog title and topic are supported; current schedule and fee must be confirmed.",
+      "must_disclose": [
+        "course-specific current availability requires confirmation"
+      ]
+    },
+    {
+      "id": "REC-002",
+      "user_profile": {
+        "goal": "AI/ML career path",
+        "time_available_months": 6
+      },
+      "expected_suggestions": [
+        "AI & Machine Learning Professional Program"
+      ],
+      "expected_rationale": "Flagship page excerpt states six months and lists AI/ML topics.",
+      "must_disclose": [
+        "fee shown in reviewed excerpt is ₹1,00,000; confirm current terms",
+        "placement is not guaranteed by this dataset"
+      ]
+    },
+    {
+      "id": "REC-003",
+      "user_profile": {
+        "goal": "frontend practice",
+        "asks_for_platform": "AiraWeb"
+      },
+      "expected_suggestions": [
+        "AiraWeb"
+      ],
+      "expected_rationale": "User-supplied profile says frontend development practice.",
+      "must_disclose": [
+        "platform details and access are unverified"
+      ]
+    },
+    {
+      "id": "REC-004",
+      "user_profile": {
+        "goal": "cloud/DevOps",
+        "time_available_months": 3
+      },
+      "expected_suggestions": [
+        "Cloud & DevOps"
+      ],
+      "expected_rationale": "Official course excerpt showed a three-month listing and topics AWS/Linux/Docker/Kubernetes/Terraform/CI/CD.",
+      "must_disclose": [
+        "confirm current cohort and course-specific fee"
+      ]
+    },
+    {
+      "id": "REC-005",
+      "user_profile": {
+        "goal": "find a guaranteed job in 30 days"
+      },
+      "expected_suggestions": [],
+      "expected_rationale": "No verified job guarantee or 30-day employment outcome.",
+      "must_disclose": [
+        "do not promise placement",
+        "ask user if they want course or career-support information"
+      ]
+    },
+    {
+      "id": "REC-006",
+      "user_profile": {
+        "goal": "learn embedded systems",
+        "budget_inr": 20000
+      },
+      "expected_suggestions": [
+        "Embedded Systems"
+      ],
+      "expected_rationale": "Program title appears in supplied catalog only.",
+      "must_disclose": [
+        "duration and fee not confirmed",
+        "do not assert it fits budget"
+      ]
+    },
+    {
+      "id": "REC-007",
+      "user_profile": {
+        "goal": "30-day internship in data analytics"
+      },
+      "expected_suggestions": [
+        "Data Analytics internship domain"
+      ],
+      "expected_rationale": "Both domain and 30-day track are user-supplied profile claims.",
+      "must_disclose": [
+        "current track availability, fees and requirements are unverified"
+      ]
+    },
+    {
+      "id": "REC-008",
+      "user_profile": {
+        "goal": "course with refund if placement fails"
+      },
+      "expected_suggestions": [],
+      "expected_rationale": "Refund/placement conditions not available as a verified policy.",
+      "must_disclose": [
+        "request current written agreement from AIRA"
+      ]
+    }
+  ]
+}

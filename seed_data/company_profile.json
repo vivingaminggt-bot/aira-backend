@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "entity": "AIRA Global Tech",
+  "tagline": {
+    "value": "THE SIGNATURE OF EDU-TECH",
+    "status": "provided_in_chat"
+  },
+  "industry": "Education Technology (Edu-Tech)",
+  "business_domain": "Technical education and professional training",
+  "location": {
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "status": "confirmed_in_chat"
+  },
+  "address": {
+    "value": "4th Floor, Tanny's Beacon, Avinashi Road (beside KMCH), Indira Nagar, Civil Aerodrome Post, Coimbatore – 641014, Tamil Nadu, India",
+    "status": "confirmed_in_chat"
+  },
+  "contact": {
+    "phone": "+91 96779 99115",
+    "email": "info@airaglobaltech.com",
+    "website": "https://www.airaglobaltech.com/",
+    "status": "confirmed_in_chat"
+  },
+  "audiences": [
+    "students",
+    "graduates",
+    "job seekers",
+    "working professionals",
+    "educational institutions",
+    "businesses"
+  ],
+  "learning_approach": [
+    "practical learning",
+    "project-based learning",
+    "industry-oriented training",
+    "career preparation"
+  ],
+  "vision": {
+    "value": "Bridge academic education and real-world industry requirements through technology-driven learning.",
+    "status": "provided_in_chat_not_independently_verified"
+  },
+  "mission": {
+    "value": [
+      "Deliver industry-relevant technical education",
+      "Develop practical and problem-solving skills",
+      "Provide hands-on experience through projects",
+      "Prepare learners for employment and entrepreneurship",
+      "Make emerging technologies accessible",
+      "Connect education and industry"
+    ],
+    "status": "provided_in_chat_not_independently_verified"
+  },
+  "services": [
+    "technical training",
+    "internship opportunities",
+    "placement preparation and career support",
+    "faculty development programs",
+    "campus training",
+    "technology workshops",
+    "college hackathons",
+    "curriculum development",
+    "corporate technical training",
+    "workforce upskilling",
+    "academic and corporate partnerships"
+  ],
+  "brand_identity": {
+    "primary_teal": "#0F766E",
+    "secondary_teal": "#14B8A6",
+    "accent_gold": "#CA9E32",
+    "background": "#FAFAF8",
+    "design_direction": "minimal, premium, professional",
+    "status": "provided_in_chat_not_independently_verified"
+  },
+  "data_quality": {
+    "source_basis": "Information supplied in the conversation and official website excerpts reviewed in the conversation.",
+    "last_reviewed": "2026-12-11",
+    "caveats": [
+      "This dataset is an informational summary, not a legal or accreditation record.",
+      "Confirm current admissions, schedules, fees, internship terms, and placement conditions with AIRA before relying on them.",
+      "The conversation noted that older materials may show ₹30,000; current official website excerpts showed ₹40,000 standard tuition for listed courses and ₹1,00,000 for the flagship program."
+    ]
+  },
+  "source_id": "SRC-USER-PROFILE",
+  "verification_summary": {
+    "confirmed_official_excerpt": [
+      "website address and contact shown in official-page excerpts",
+      "some course listing details",
+      "flagship AI/ML program headline fee, duration and phase structure"
+    ],
+    "user_supplied_unverified": [
+      "vision/mission wording",
+      "tagline and brand palette",
+      "practice platform names/descriptions",
+      "30/45/60-day internship tracks and complete internship domain list",
+      "broader service descriptions"
+    ],
+    "not_provided": [
+      "registered legal entity identifiers",
+      "accreditation status",
+      "refund policy details",
+      "admissions eligibility and dates",
+      "course-specific schedules for every program",
+      "internship fee and eligibility",
+      "placement outcomes or enforceable guarantee terms"
+    ]
+  }
+}

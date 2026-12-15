@@ -1,0 +1,11 @@
+﻿document_id,file_path,title,evidence_status,source_ids,reviewed
+DOC-001-company-overview,rag_documents/DOC-001-company-overview.md,Company overview,official_and_user_profile,SRC-OFFICIAL-HOME;SRC-USER-PROFILE,2026-12-11
+DOC-002-contact,rag_documents/DOC-002-contact.md,Contact and location,official_site_excerpt,SRC-OFFICIAL-HOME,2026-12-11
+DOC-003-courses,rag_documents/DOC-003-courses.md,Courses and standard tuition,official_site_excerpt,SRC-OFFICIAL-COURSES,2026-12-11
+DOC-004-flagship,rag_documents/DOC-004-flagship.md,Flagship program,official_site_excerpt,SRC-OFFICIAL-FLAGSHIP,2026-12-11
+DOC-005-internships,rag_documents/DOC-005-internships.md,Separate internship domains and tracks,user_supplied_unverified,SRC-USER-PROFILE,2026-12-11
+DOC-006-platforms,rag_documents/DOC-006-platforms.md,Learning practice platforms,user_supplied_unverified,SRC-USER-PROFILE,2026-12-11
+DOC-007-services,rag_documents/DOC-007-services.md,Institutional and corporate services,user_supplied_unverified,SRC-USER-PROFILE,2026-12-11
+DOC-008-unknowns,rag_documents/DOC-008-unknowns.md,Policies and unverified details,knowledge_gap,SRC-NOT-PROVIDED,2026-12-11
+DOC-009-price-conflict,rag_documents/DOC-009-price-conflict.md,Pricing caveat,mixed,SRC-USER-PROFILE;SRC-OFFICIAL-COURSES;SRC-OFFICIAL-FLAGSHIP,2026-12-11
+DOC-010-course-count,rag_documents/DOC-010-course-count.md,Catalog count caveat,mixed,SRC-USER-PROFILE;SRC-OFFICIAL-HOME,2026-12-11

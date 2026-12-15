@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "sources": {
+    "SRC-OFFICIAL-HOME": {
+      "source_type": "official_website_excerpt",
+      "title": "AIRA Global Tech homepage excerpt",
+      "url": "https://www.airaglobaltech.com/",
+      "reviewed": "2026-12-11",
+      "trust": "official_source_excerpt_in_prior_conversation",
+      "notes": "Website excerpt reviewed in the preceding conversation; not a live availability guarantee."
+    },
+    "SRC-OFFICIAL-COURSES": {
+      "source_type": "official_website_excerpt",
+      "title": "AIRA courses page excerpt",
+      "url": "https://www.airaglobaltech.com/courses",
+      "reviewed": "2026-12-11",
+      "trust": "official_source_excerpt_in_prior_conversation",
+      "notes": "Excerpt showed ₹40,000 standard tuition and three months for listed courses; confirm course-specific terms."
+    },
+    "SRC-OFFICIAL-FLAGSHIP": {
+      "source_type": "official_website_excerpt",
+      "title": "AI & Machine Learning Professional Program page excerpt",
+      "url": "https://www.airaglobaltech.com/programs/ai-machine-learning-professional-program",
+      "reviewed": "2026-12-11",
+      "trust": "official_source_excerpt_in_prior_conversation",
+      "notes": "Excerpt showed ₹1,00,000 and six months, with 3+2+1 month phases."
+    },
+    "SRC-OFFICIAL-INTERNSHIP": {
+      "source_type": "official_website_excerpt",
+      "title": "Internship in Coimbatore page excerpt",
+      "url": "https://www.airaglobaltech.com/internship-in-coimbatore",
+      "reviewed": "2026-12-11",
+      "trust": "official_source_excerpt_in_prior_conversation",
+      "notes": "Used only for location/contact confirmation. User-supplied internship tracks/domains are separately labeled."
+    },
+    "SRC-USER-PROFILE": {
+      "source_type": "user_supplied_profile",
+      "title": "Company profile pasted by user",
+      "url": null,
+      "reviewed": "2026-12-11",
+      "trust": "unverified_user_supplied_claims",
+      "notes": "Useful as a draft knowledge source; company-specific claims are not independently verified unless separately corroborated."
+    },
+    "SRC-NOT-PROVIDED": {
+      "source_type": "knowledge_gap",
+      "title": "Not provided in conversation or reviewed excerpts",
+      "url": null,
+      "reviewed": "2026-12-11",
+      "trust": "unknown",
+      "notes": "Bot must abstain and suggest contacting AIRA."
+    }
+  }
+}

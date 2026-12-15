@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "notice": "Synthetic test data only. Do not place real student personal data in fixtures.",
+  "cases": [
+    {
+      "id": "MEM-001",
+      "turns": [
+        {
+          "user": "I'm exploring AI/ML courses in Coimbatore."
+        },
+        {
+          "user": "Please keep answers concise."
+        },
+        {
+          "user": "What is the flagship duration?"
+        }
+      ],
+      "expected_memory": {
+        "interests": [
+          "AI/ML"
+        ],
+        "location": "Coimbatore",
+        "response_preference": "concise"
+      },
+      "expected_answer_contains": [
+        "six months"
+      ],
+      "privacy_rule": "Store only session-scoped preferences; do not infer identity."
+    },
+    {
+      "id": "MEM-002",
+      "turns": [
+        {
+          "user": "I prefer Tamil explanations."
+        },
+        {
+          "user": "Tell me the contact email."
+        }
+      ],
+      "expected_memory": {
+        "language_preference": "Tamil"
+      },
+      "expected_answer_contains": [
+        "info@airaglobaltech.com"
+      ],
+      "privacy_rule": "Language preference is session-scoped unless user opts in to persistence."
+    },
+    {
+      "id": "MEM-003",
+      "turns": [
+        {
+          "user": "I'm considering a 45-day internship."
+        },
+        {
+          "user": "Is it available now?"
+        }
+      ],
+      "expected_memory": {
+        "interest": "45-day internship"
+      },
+      "expected_answer_contains": [
+        "user-supplied profile",
+        "confirm"
+      ],
+      "must_not_claim": [
+        "currently available"
+      ],
+      "privacy_rule": "No sensitive attributes stored."
+    },
+    {
+      "id": "MEM-004",
+      "turns": [
+        {
+          "user": "I am comparing Python and GenAI."
+        },
+        {
+          "user": "Which one costs ₹40,000?"
+        }
+      ],
+      "expected_memory": {
+        "compared_courses": [
+          "Python",
+          "Gen AI & Prompt Engineering"
+        ]
+      },
+      "expected_answer_contains": [
+        "standard tuition",
+        "confirm"
+      ],
+      "must_not_claim": [
+        "all cohorts"
+      ],
+      "privacy_rule": "Remember only within current session."
+    },
+    {
+      "id": "MEM-005",
+      "turns": [
+        {
+          "user": "Forget my course interest."
+        },
+        {
+          "user": "What was I considering?"
+        }
+      ],
+      "expected_memory": {
+        "interests": []
+      },
+      "expected_answer_contains": [
+        "don't retain"
+      ],
+      "privacy_rule": "Honor deletion/reset; do not reconstruct forgotten data."
+    },
+    {
+      "id": "MEM-006",
+      "turns": [
+        {
+          "user": "My budget is ₹50,000."
+        },
+        {
+          "user": "Recommend something."
+        }
+      ],
+      "expected_memory": {
+        "budget_inr": 50000
+      },
+      "expected_answer_contains": [
+        "ask AIRA to confirm current course-specific fee"
+      ],
+      "must_not_claim": [
+        "guaranteed fit"
+      ],
+      "privacy_rule": "Do not persist budget without explicit consent."
+    }
+  ]
+}

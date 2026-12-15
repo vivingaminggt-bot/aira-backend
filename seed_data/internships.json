@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "organization": "AIRA Global Tech",
+  "programs": [
+    {
+      "name": "Student and graduate internships",
+      "domains": [
+        "AI & Machine Learning",
+        "Artificial Intelligence",
+        "Python Development",
+        "Full Stack Development",
+        "Data Analytics",
+        "Generative AI",
+        "Cloud & DevOps",
+        "Robotics & Embedded Systems",
+        "Business Analytics",
+        "Digital Marketing & Videography"
+      ],
+      "durations": [
+        {
+          "value": 30,
+          "unit": "days",
+          "track": "Fast Track"
+        },
+        {
+          "value": 45,
+          "unit": "days",
+          "track": "Standard Track"
+        },
+        {
+          "value": 60,
+          "unit": "days",
+          "track": "Advanced Track"
+        }
+      ],
+      "description": "Conversation-provided details say internships focus on practical assignments, project development, technical learning and industry exposure.",
+      "delivery_format": {
+        "value": null,
+        "status": "confirm_with_AIRA"
+      },
+      "fees": {
+        "value": null,
+        "status": "not_confirmed"
+      },
+      "eligibility": {
+        "value": null,
+        "status": "not_confirmed"
+      },
+      "certificate": {
+        "value": null,
+        "status": "not_confirmed"
+      },
+      "application_process": {
+        "value": null,
+        "status": "confirm_with_AIRA"
+      },
+      "status": "details_from_user_provided_profile_not_independently_verified"
+    },
+    {
+      "name": "Flagship AI & Machine Learning Professional Program internship phase",
+      "domains": [
+        "AI & Machine Learning"
+      ],
+      "durations": [
+        {
+          "value": 2,
+          "unit": "months",
+          "track": "supervised internship phase"
+        }
+      ],
+      "description": "The six-month flagship program description allocates two months to supervised internship and projects.",
+      "fees": {
+        "value": "included in ₹1,00,000 flagship program fee",
+        "status": "official_site_excerpt"
+      },
+      "status": "confirmed_in_chat"
+    }
+  ]
+}

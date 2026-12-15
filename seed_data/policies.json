@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "organization": "AIRA Global Tech",
+  "policies": [
+    {
+      "topic": "Student agreement / bond sheet",
+      "summary": "A written student agreement is mentioned for the flagship AI & Machine Learning Professional Program. Exact clauses and whether other programs use an agreement are not reproduced or confirmed here.",
+      "status": "official_site_excerpt_requires_document_review",
+      "source_id": "SRC-OFFICIAL-FLAGSHIP",
+      "action": "Request and review the current agreement before payment or enrollment."
+    },
+    {
+      "topic": "Fees and payment",
+      "summary": "Reviewed excerpts showed ₹40,000 standard tuition for selected courses and ₹1,00,000 for the flagship program. A user-supplied note mentions an older ₹30,000 figure. A universal price list, installment terms and other charges are not confirmed.",
+      "status": "mixed_confirm_current_quote",
+      "source_id": "SRC-OFFICIAL-COURSES;SRC-OFFICIAL-FLAGSHIP;SRC-USER-PROFILE",
+      "action": "Request a current written, course-specific fee breakdown."
+    },
+    {
+      "topic": "Refund and cancellation",
+      "summary": null,
+      "status": "not_provided",
+      "source_id": "SRC-NOT-PROVIDED",
+      "action": "Request the current written policy from AIRA; do not infer eligibility or outcome."
+    },
+    {
+      "topic": "Privacy and student data",
+      "summary": null,
+      "status": "not_provided",
+      "source_id": "SRC-NOT-PROVIDED",
+      "action": "Request the current privacy notice before sharing personal information."
+    },
+    {
+      "topic": "Grievance / complaints",
+      "summary": null,
+      "status": "not_provided",
+      "source_id": "SRC-NOT-PROVIDED",
+      "action": "Request the current grievance procedure and contact."
+    },
+    {
+      "topic": "Attendance requirements",
+      "summary": null,
+      "status": "not_provided",
+      "source_id": "SRC-NOT-PROVIDED",
+      "action": "Check the current program agreement or written terms."
+    },
+    {
+      "topic": "Project code ownership and confidentiality",
+      "summary": null,
+      "status": "not_provided",
+      "source_id": "SRC-NOT-PROVIDED",
+      "action": "Request written project/IP/confidentiality terms before contributing code."
+    },
+    {
+      "topic": "Certificate issuance",
+      "summary": null,
+      "status": "not_provided",
+      "source_id": "SRC-NOT-PROVIDED",
+      "action": "Ask AIRA for current certificate criteria and issuer details."
+    },
+    {
+      "topic": "Placement guarantee and outcomes",
+      "summary": "Placement preparation/support is described, but a universal job guarantee, salary outcome or enforceable placement result was not established.",
+      "status": "not_provided_for_guarantee",
+      "source_id": "SRC-NOT-PROVIDED",
+      "action": "Review current written placement terms and ask for dated, auditable outcomes."
+    }
+  ]
+}

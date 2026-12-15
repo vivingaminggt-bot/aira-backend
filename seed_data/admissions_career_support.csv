@@ -1,0 +1,12 @@
+﻿area,item,details,status,source_id
+admissions,official_contact_path,,official_site_excerpt,SRC-OFFICIAL-HOME
+admissions,enrollment_path,The official-site excerpt includes Enroll/Apply and contact or discovery-call pathways.,official_site_excerpt,SRC-OFFICIAL-HOME
+admissions,eligibility,,not_provided,SRC-NOT-PROVIDED
+admissions,batch_dates_and_timings,,not_provided,SRC-NOT-PROVIDED
+admissions,application_or_registration_fee,,not_provided,SRC-NOT-PROVIDED
+career_support,Placement preparation,One month is allocated in the flagship program structure; official excerpt describes interview and resume preparation.,official_site_excerpt,SRC-OFFICIAL-FLAGSHIP
+career_support,Internship and project experience,Two-month supervised internship/project phase is described in the flagship program.,official_site_excerpt,SRC-OFFICIAL-FLAGSHIP
+career_support,Internship opportunities,Separate internship domains and 30/45/60-day tracks appear in the supplied profile; current availability and terms are unverified.,user_supplied_unverified,SRC-USER-PROFILE
+career_support,guaranteed_placement,,not_provided,SRC-NOT-PROVIDED
+career_support,salary_or_placement_statistics,,not_provided,SRC-NOT-PROVIDED
+career_support,eligibility_for_career_services,,not_provided,SRC-NOT-PROVIDED
