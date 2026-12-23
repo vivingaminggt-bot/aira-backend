@@ -9,9 +9,11 @@ from app.answers import answer_question
 from app.documents import init_docs_table, router as documents_router
 from app.feedback import init_db, router as feedback_router
 from app.knowledge import load_knowledge
+from fastapi.middleware.cors import CORSMiddleware
+from app.llm import ask_llm, greeting_reply
 from app.memory import SessionStore
 from app.recommend import recommend
-from app.search import SearchIndex
+from app.search import SearchIndex, tokenize
 
 state = {}
 
@@ -19,6 +21,29 @@ ACTION_ANSWERS = {
     "interests_cleared": "Done. I've removed your course interest from this session. I don't retain it after a reset.",
     "session_cleared": "Done. I've cleared everything from this session. I don't retain any of it.",
 }
+
+# Answers starting with this text mean the knowledge base had no confident match.
+NOT_CONFIRMED_PREFIX = "This is not confirmed in the approved AIRA knowledge base"
+NOT_CONFIRMED_TEXT = (
+    "This is not confirmed in the approved AIRA knowledge base. "
+    "Please contact AIRA for the current information."
+)
+
+# Words that appear in many AIRA records and say nothing about the subject.
+GENERIC_TERMS = {
+    "offer", "offers", "course", "courses", "aira", "training", "institute",
+    "provide", "have", "available", "you", "your", "any", "there", "does",
+    "do", "start", "join", "study", "learn", "fee", "fees", "duration",
+}
+
+
+def has_real_match(query, record_text):
+    """True if the query has a subject word (not a generic word) found in the record."""
+    terms = [t for t in tokenize(query) if t not in GENERIC_TERMS]
+    if not terms:
+        return True
+    text = record_text.lower()
+    return any(t in text for t in terms)
 
 
 @asynccontextmanager
@@ -35,6 +60,12 @@ async def lifespan(app):
 
 
 app = FastAPI(title="AIRA Assistant API", version="0.1.0", lifespan=lifespan)
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 app.include_router(feedback_router)
 app.include_router(documents_router)
 app.include_router(admin_router)
@@ -89,7 +120,26 @@ def chat(req: ChatRequest):
         return build_response(req.session_id, ACTION_ANSWERS[action],
                               "session_memory", [], 1.0, False, None)
 
+    hello = greeting_reply(req.message)
+    if hello:
+        return build_response(req.session_id, hello, "general_chat", [], 1.0, False, None)
+
     result = answer_question(req.message, state["index"])
+
+    # Check whether the best search hit really relates to the question.
+    top = state["index"].search(req.message, 3)
+    top_text = " ".join(f"{r.title} {r.text}" for _, r in top[:1])
+    weak_match = bool(top) and not has_real_match(req.message, top_text)
+
+    if weak_match or result.answer.startswith(NOT_CONFIRMED_PREFIX):
+        notes = [r.text for _, r in top]
+        llm_text = ask_llm(req.message, notes)
+        if llm_text:
+            return build_response(req.session_id, llm_text, "llm_general", [], 0.5, True, None)
+        if weak_match:
+            return build_response(req.session_id, NOT_CONFIRMED_TEXT, "not_confirmed",
+                                  ["SRC-NOT-PROVIDED"], 0.3, True, None)
+
     return build_response(req.session_id, result.answer, result.answer_status,
                           result.citations, result.confidence,
                           result.needs_human_confirmation, result.matched_title)
